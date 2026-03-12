@@ -1,0 +1,8 @@
+office customization tool
+office deployment tool
+copy configuration and officedeployment file into Office 2021 in C
+open officedeploymenttool as a administrator
+then cd to Office 2021
+office deployment tool 2021 - setup /configure configuration.xml
+it will install all things which we choose in office customization tool
+

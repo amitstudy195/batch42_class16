@@ -1,0 +1,37 @@
+what is javascript
+what is diff b/w javascript and javascript
+diff var, let and const
+what are the main advantage of js over python and java
+what are diff data types of js
+what are primitive data types
+what are 
+
+
+
+
+
+can we js inthe browser and outside the browser
+what is v8  engine
+ho wto declare variable in js
+what is typeof operator
+what is instanceof operator
+ehat is diff b/w == and ===(eqality)
+what is diff b/w null and undefined
+what is event bubbling
+what is event propagation
+what is diff b/w map and set
+what is diff b/w map,set, weakmap, and weakset
+what is the use of preventdefault
+how to stop the default behaviour of form when we submit
+what is function
+how to define the function , call the function
+what is named function
+what is function expression
+
+what is arrow function
+
+
+what is recursive function
+what is high order function
+
+
